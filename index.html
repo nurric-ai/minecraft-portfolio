@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krushna Dere · Minecraft builds</title>
+<meta name="description" content="Minecraft castles, cities, towns, mansions and fantasy worlds by Krushna Dere.">
+<meta property="og:title" content="Krushna Dere · Minecraft builds">
+<meta property="og:image" content="img/imperium/0.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'%3E%3Cpath fill='%231c4f8a' d='M0 0h4v4H0z'/%3E%3Cpath fill='%23f2c14e' d='M1 1h2v2H1z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img src="img/imperium/0.webp" alt="Imperium: a marble temple above a reflecting pool at sunset" fetchpriority="high">
+  <div class="hero-text">
+    <h1>Krushna Dere</h1>
+    <p>Minecraft builds, from single estates to a map a thousand blocks wide.</p>
+    <div class="actions">
+      <a class="btn solid" href="#builds">See the builds</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </div>
+</header>
+
+<main id="builds">
+  <div class="bar">
+    <h2>Builds</h2>
+    <nav class="filters" aria-label="Filter builds"></nav>
+  </div>
+  <p class="key">The blue square beside each size shows its footprint next to a 1001 × 1001 map.</p>
+  <ol class="grid"></ol>
+</main>
+
+<footer id="contact">
+  <h2>Want something built?</h2>
+  <p>Send a reference image or a description, the size you need and your Minecraft version. Builds are written as custom Java generators and handed over as WorldEdit schematics.</p>
+  <dl>
+    <div><dt>Discord</dt><dd><button class="copy" data-copy="nottybro_28649">nottybro_28649 <span>Copy</span></button></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:euron.wigisec@gmail.com">euron.wigisec@gmail.com</a></dd></div>
+  </dl>
+</footer>
+
+<dialog class="viewer" aria-label="Build screenshots">
+  <div class="viewer-head">
+    <h3></h3>
+    <span class="counter"></span>
+    <button class="close" aria-label="Close">✕</button>
+  </div>
+  <div class="stage">
+    <button class="step prev" aria-label="Previous screenshot">‹</button>
+    <img alt="">
+    <button class="step next" aria-label="Next screenshot">›</button>
+  </div>
+  <div class="strip"></div>
+</dialog>
+
+<script src="builds.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
