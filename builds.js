@@ -96,14 +96,6 @@ window.BUILDS = [
   "count": 6
  },
  {
-  "slug": "tidegrand",
-  "name": "Tidegrand",
-  "group": "cities",
-  "size": null,
-  "line": "A terraced harbour fortress with three great gates and a wreck in the bay.",
-  "count": 7
- },
- {
   "slug": "aurelia",
   "name": "Aurelia Forum",
   "group": "cities",
@@ -180,18 +172,6 @@ window.BUILDS = [
   "count": 8
  },
  {
-  "slug": "skyroot",
-  "name": "Skyroot Academy",
-  "group": "fantasy",
-  "size": [
-   359,
-   181,
-   307
-  ],
-  "line": "A floating research citadel with a flying ship and a lantern-hung blossom tree.",
-  "count": 5
- },
- {
   "slug": "hearthvale",
   "name": "Hearthvale",
   "group": "towns",
@@ -244,14 +224,6 @@ window.BUILDS = [
   "count": 5
  },
  {
-  "slug": "temple",
-  "name": "Overgrown Temple",
-  "group": "fantasy",
-  "size": null,
-  "line": "A jungle temple with trial corridors and a forge hidden at its heart.",
-  "count": 5
- },
- {
   "slug": "frozen",
   "name": "Frozen Prison",
   "group": "castles",
@@ -265,42 +237,6 @@ window.BUILDS = [
   "group": "castles",
   "size": null,
   "line": "A war fortress ringed by lava and built around a giant portal.",
-  "count": 4
- },
- {
-  "slug": "guardians",
-  "name": "Guardians' Hall",
-  "group": "castles",
-  "size": null,
-  "line": "A teal-spired memorial hall with golden statues on its plaza.",
-  "count": 3
- },
- {
-  "slug": "frosthold",
-  "name": "Frosthold",
-  "group": "castles",
-  "size": [
-   130,
-   47,
-   130
-  ],
-  "line": "A ring of snowbound towers around a stepped keep.",
-  "count": 5
- },
- {
-  "slug": "briarwatch",
-  "name": "Briarwatch",
-  "group": "castles",
-  "size": null,
-  "line": "A red-roofed castle town with a keep, market and smithy.",
-  "count": 5
- },
- {
-  "slug": "shore-siege",
-  "name": "Siege on the Shore",
-  "group": "castles",
-  "size": null,
-  "line": "A walled port under attack, with a tall ship standing off the beach.",
   "count": 4
  },
  {
@@ -326,18 +262,6 @@ window.BUILDS = [
   ],
   "line": "A village after the raid: breached wall, burnt roofs and smoke.",
   "count": 4
- },
- {
-  "slug": "evil-bunker",
-  "name": "Evil Bunker",
-  "group": "fantasy",
-  "size": [
-   128,
-   73,
-   96
-  ],
-  "line": "A villain's underground base with a command hall, quarters and trap corridors.",
-  "count": 6
  },
  {
   "slug": "pagoda-village",
